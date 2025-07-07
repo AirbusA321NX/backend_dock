@@ -330,6 +330,12 @@ This modular design supports flexible querying and is easily extendable for futu
 
 ---
 
+### 📄 Grievance Cell Documentation
+
+[Download Grievance Cell Documentation.docx](./Grievance%20Cell%20Documentation.docx)
+
+---
+
 ## Contributing
 
 * Fork repository
