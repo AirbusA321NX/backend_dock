@@ -1,0 +1,12 @@
+.git
+.idea
+.vscode
+__pycache__
+*.pyc
+.pytest_cache
+.venv
+venv
+env
+Dockerfile
+docker-compose.yml
+Grievance Cell Documentation.docx

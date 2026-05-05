@@ -1,0 +1,10 @@
+services:
+  backend:
+    build: .
+    container_name: grievance-cell-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./grievance.db:/app/grievance.db
+      - ./uploads:/app/uploads
+    restart: unless-stopped
